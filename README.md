@@ -7,6 +7,7 @@
 </html>
 
 🔭 Checkout my current projects
+
 🌱 Currently Learning: SQL & Power BI  
 📍 India  
 📫 Reach me: theaniketmishra2805@gmail.com
